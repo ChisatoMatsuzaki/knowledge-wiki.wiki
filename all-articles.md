@@ -12,6 +12,10 @@
 * [just_audio](just_audio)
 * [flutter_launcher_icon](flutter_launcher_icon)
 
+## [JavaScript](javascript)
+
+* [for](js_for)
+
 ## [その他](others)
 
 * [gem installでpermissionエラー](gem_permission_error)
