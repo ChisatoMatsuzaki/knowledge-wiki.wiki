@@ -1,4 +1,4 @@
-# flutterfire-cliを使用してgoogle Analyticsを組み込む　（作業中）
+# flutterfire-cliを使用してgoogle Analyticsを組み込む
 
 The date this article was written : 2023/11/4
 
