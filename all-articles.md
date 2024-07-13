@@ -14,6 +14,10 @@
 * [just_audio](just_audio)
 * [flutter_launcher_icon](flutter_launcher_icon)
 
+## [iOS / Xcode / iOS Simulator 関連](apple_dev_related)
+
+* [Unable to boot the Simulator.でSimulatorが起動できないとき](Unable_to_boot_the_Simulator)
+
 ## [JavaScript](javascript)
 
 * [for](js_for)
